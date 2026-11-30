@@ -2,9 +2,12 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import  PrimaryButton from  "@/components/PrimaryButton/PrimaryButton";
+ "@/components/PrimaryButton";
 
 export default function Contact() {
   const [sent, setSent] = useState(false);
+  
 
   return (
     <div className="min-h-screen bg-gray-50 py-12 px-6">
@@ -62,13 +65,7 @@ export default function Contact() {
                 className="mt-1 w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
-
-            <button
-              type="submit"
-              className="w-full py-2.5 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700"
-            >
-              Message Bhejein
-            </button>
+                <PrimaryButton text="Message Bhejein" type="submit"/>
           </form>
         )}
 

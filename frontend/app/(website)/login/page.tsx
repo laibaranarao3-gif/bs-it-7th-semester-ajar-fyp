@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import PrimaryButton from "../../components/PrimaryButton/PrimaryButton";
+import PrimaryButton from "../../../components/PrimaryButton/PrimaryButton";
 
 const USERS = [
   { email: "admin@gmail.com", password: "12345678", role: "admin", redirect: "/admin" },
