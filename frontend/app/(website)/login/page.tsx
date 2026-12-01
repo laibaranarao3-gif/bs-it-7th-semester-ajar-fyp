@@ -8,7 +8,7 @@ const USERS = [
   { email: "admin@gmail.com", password: "12345678", role: "admin", redirect: "/admin" },
   { email: "focal@gmail.com", password: "12345678", role: "focal", redirect: "/focalperson" },
   { email: "donor@gmail.com", password: "12345678", role: "donor", redirect: "/donate" },
-  { email: "needy@gmail.com", password: "12345678", role: "needy", redirect: "/need-help" },
+  { email: "needy@gmail.com", password: "12345678", role: "needy", redirect: "/donate/need-help" },
 ];
 
 export default function LoginPage() {
