@@ -10,7 +10,7 @@ export default function DashboardPage() {
   const [showForm, setShowForm] = useState(false);
   const { allDonations, setAllDonations } = useDonations();
   const [activeTab, setActiveTab] = useState("Dashboard");
-  const [showForm, setShowForm] = useState(false); // Add Items ke liye
+  // Add Items ke liye
 
   function handleDonate(e: any) {
     e.preventDefault();
@@ -30,11 +30,11 @@ export default function DashboardPage() {
   }
 
   return (
-    <div>
+    
       <div className="flex justify-between items-center my-6">
         <h1 className="text-3xl font-bold text-[#1e2d24]">AJAR - Donor Panel</h1>
         <button onClick={() => setShowForm(!showForm)} className="bg-[#1e2d24] text-white font-bold px-5 py-2.5 rounded-lg">{showForm ? "Close" : "+ Add Items"}</button>
-    <div className="flex min-h-screen bg-gray-100">
+    <div className="flex min-h-screen bg-gray-100"></div>
       <div className="w-52 bg-[#1e2d24] text-white p-5">
         <h1 className="font-bold text-xl mb-8">Ajar</h1>
         <ul className="space-y-2 text-sm">
